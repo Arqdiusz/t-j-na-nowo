@@ -10,6 +10,9 @@
 body{margin:0;background:#F6F7FB}
 a{color:#1B3A8C}a:hover{color:#10235A}
 .ph{background:repeating-linear-gradient(135deg,#DDE2EE 0 12px,#E7EAF3 12px 24px);color:#4A5577;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px}
+.deco{position:absolute;top:0;right:0;bottom:0;left:0;background-repeat:no-repeat;pointer-events:none}
+.decoN{background-image:url(img/grocery-navy.svg)}
+.decoW{background-image:url(img/grocery-white.svg)}
 </style>
 </head>
 <body>
@@ -40,7 +43,9 @@ a{color:#1B3A8C}a:hover{color:#10235A}
 </div>
 </header>
 
-<section style="max-width:1240px;margin:0 auto;padding:48px 24px 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="position:relative;overflow:hidden">
+<div class="deco decoN" style="background-size:2300px auto;background-position:50% 35%;opacity:.10"></div>
+<section style="max-width:1240px;margin:0 auto;padding:48px 24px 56px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;position:relative">
 <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:20px">
 <span style="align-self:flex-start;background:#DCE3F5;color:#10235A;font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px">Oferta dla klienta ważna 07.12 – 23.12.2026</span>
 <h1 style="margin:0;font-family:Fraunces,serif;font-weight:700;font-size:60px;line-height:1.05;color:#10235A">Świeżo, lokalnie, po sąsiedzku.</h1>
@@ -64,6 +69,7 @@ a{color:#1B3A8C}a:hover{color:#10235A}
 </div>
 </div>
 </section>
+</div>
 
 <section style="background:#FFFFFF;border-top:1px solid #DDE2EE;border-bottom:1px solid #DDE2EE">
 <div style="max-width:1240px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;gap:20px;align-items:center">
@@ -96,8 +102,9 @@ a{color:#1B3A8C}a:hover{color:#10235A}
 </div>
 </section>
 
-<section style="background:#E9EDF6">
-<div style="max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:28px">
+<section style="background:#E9EDF6;position:relative;overflow:hidden">
+<div class="deco decoN" style="background-size:2000px auto;background-position:30% 70%;opacity:.08"></div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:28px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px"><h2 style="margin:0;font-family:Fraunces,serif;font-size:36px;color:#10235A">Aktualności i konkursy</h2><a href="#" style="font-weight:600">Wszystkie aktualności →</a></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
 <article style="background:#FFF;border-radius:20px;overflow:hidden"><img src="https://tradycjaijakosc.com.pl/assets/images/konkurs-kozlowski-www-2-2026.jpg" alt="KONKURS! Bilety na finał PGE Ekstraligi!" style="height:180px;width:100%;object-fit:cover;display:block"><div style="padding:20px;display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;color:#4A5577">15 września 2026</span><h3 style="margin:0;font-size:19px;line-height:1.35">KONKURS! Bilety na finał PGE Ekstraligi!</h3></div></article>
@@ -107,14 +114,15 @@ a{color:#1B3A8C}a:hover{color:#10235A}
 </div>
 </section>
 
-<footer style="background:#10235A;color:#DCE3F5">
-<div style="max-width:1240px;margin:0 auto;padding:56px 24px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
+<footer style="background:#10235A;color:#DCE3F5;position:relative;overflow:hidden">
+<div class="deco decoW" style="background-size:1800px auto;background-position:70% 85%;opacity:.07"></div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:56px 24px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px">
 <div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:Fraunces,serif;font-size:22px;color:#FFF;font-weight:700">Tradycja &amp; Jakość</span><span>Tradycja i Jakość Sp. z o.o.</span><span>al. Jana Kasprowicza 85<br>51-146 Wrocław</span></div>
 <div style="display:flex;flex-direction:column;gap:8px"><span style="color:#FFF;font-weight:600">Biuro</span><span>tel. 71 377 29 82</span><span>fax 71 343 74 76</span><a href="mailto:sekretariat@tradycjaijakosc.com.pl" style="color:#DCE3F5">sekretariat@tradycjaijakosc.com.pl</a><span>pn–pt 7:00–15:00</span></div>
 <div style="display:flex;flex-direction:column;gap:8px"><span style="color:#FFF;font-weight:600">Na skróty</span><a href="https://tradycjaijakosc.com.pl/o-nas.html" style="color:#DCE3F5">O nas</a><a href="https://tradycjaijakosc.com.pl/promocje.html" style="color:#DCE3F5">Specjalna oferta dla klienta</a><a href="https://tradycjaijakosc.com.pl/nasze-sklepy/" style="color:#DCE3F5">Nasze sklepy</a><a href="https://tradycjaijakosc.com.pl/dla-klienta/" style="color:#DCE3F5">Dla klienta</a><a href="https://tradycjaijakosc.com.pl/dla-inwestorow/" style="color:#DCE3F5">Dla inwestorów</a><a href="https://tradycjaijakosc.com.pl/kariera/" style="color:#DCE3F5">Kariera</a></div>
 <div style="display:flex;flex-direction:column;gap:8px"><span style="color:#FFF;font-weight:600">Informacje</span><a href="https://tradycjaijakosc.com.pl/elementy-strony/polityka-prywatnosci.html" style="color:#DCE3F5">Polityka prywatności</a><a href="https://tradycjaijakosc.com.pl/elementy-strony/polityka-ochrony-sygnalistow.html" style="color:#DCE3F5">Polityka ochrony sygnalistów</a><a href="https://tradycjaijakosc.com.pl/kontakt.html" style="color:#DCE3F5">Kontakt</a><a href="https://tradycjaijakosc.com.pl/centrum-biurowe-leszczynskiego.html" style="color:#DCE3F5">Centrum Biurowe</a></div>
 </div>
-<div style="max-width:1240px;margin:0 auto;padding:20px 24px;border-top:1px solid #2A3F7A;font-size:13px;color:#AFBDE3">© 2026 Tradycja i Jakość Sp. z o.o.</div>
+<div style="position:relative;max-width:1240px;margin:0 auto;padding:20px 24px;border-top:1px solid #2A3F7A;font-size:13px;color:#AFBDE3">© 2026 Tradycja i Jakość Sp. z o.o.</div>
 </footer>
 
 </div>
